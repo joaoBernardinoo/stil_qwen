@@ -1,0 +1,5 @@
+{
+  "base": "stil-tutor-qwen35-base:latest",
+  "unbalanced": "stil-tutor-qwen35-unbalanced:latest",
+  "balanced": "stil-tutor-qwen35-balanced:latest"
+}

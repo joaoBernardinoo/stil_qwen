@@ -1,0 +1,10 @@
+transformers>=5.0,<6
+peft>=0.15
+accelerate>=1.5
+datasets>=3.0
+torch
+pandas
+scikit-learn
+matplotlib
+requests
+tqdm

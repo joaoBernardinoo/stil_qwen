@@ -1,0 +1,1501 @@
+id,article_id,language,text,reference,E1_zero_shot,E1_zero_shot_raw,E2_few_shot,E2_few_shot_raw,E3_unbalanced,E3_unbalanced_raw,E4_balanced,E4_balanced_raw
+0218b65b00a4a8be63e7ed95,stil2019/long_paper_p134,pt,"As classes de entidades selecionadas para a avaliação foram Pessoa, Organização e Localização, por serem categorias semânticas altamente utilizadas nos eventos de avaliação conjunta na língua portuguesa, como é o caso do HAREM, e por apresentarem significativa relevância na investigação policial, como se depreende do resultado da pesquisa apresentada na Seção 4.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+03da29afd5fe029c05cbb435,stil2019/long_paper_p134,pt,"Em relação às entidades, nota-se que, por convenção, as entidades Pessoas e Organização são escritas em caixa alta, como exemplificado nas Figuras 2 e 1..",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+0b546a528760acc71cca28b6,stil2019/long_paper_p134,pt,"As investigações policiais de combate ao crime de Lavagem de Dinheiro, previsto na Lei no 9.613/98 e alterado pela Lei 12.683/12, ocupam um importante papel social com desta que na mídia, a exemplo da Operação Lava Jato, na medida em que enfrentam a corrupção e expõem o descaso com os recursos que deveriam ser revertidos para a sociedade, mas que estão sendo utilizados para o enriquecimento de poucos.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+0b574d77007654c83791fb41,stil2019/long_paper_p134,pt,Em foi identificada a dificuldade em lidar com os depoimentos anônimos de vítimas e testemunhas de crimes.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+0bba711c8139ef862492037e,stil2019/long_paper_p134,pt,Outras informações que gostaria de acrescentar..,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+0e424104b332dd77daed2cd3,stil2019/long_paper_p134,pt,É parceiro ou auxiliar (consciente mente).,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+0e5cdd9b43349a2324a34bfb,stil2019/long_paper_p134,pt,"O concurso de pessoas é indispensável à consecução penal do delito, o que funciona como fator altamente complicador.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+15e922b186df58d78171450e,stil2019/long_paper_p134,pt,"As 15 peças policiais selecionadas (seção 3) foram processadas pelas ferramentas LSTM+CNN e Spacy, e submetidas à avaliação de desempenho para as classes de Entidades Nomeadas: Pessoa, Organização e Localização.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+171ee1a74bef04c1114f38fb,stil2019/long_paper_p134,pt,"peça policial utilizada para a oitiva de alguém que se presume ser o autor do crime investigado, mas ainda há dúvidas quanto à autoria.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+2524205625057b7f836486a6,stil2019/long_paper_p134,pt,"Por outro lado, os resultados apresentaram melhor precisão na técnica convencional, que depende de anotação.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+2ccd6bdaa476c4fbab68adfd,stil2019/long_paper_p134,pt,"O escopo deste trabalho consiste na aplicação de técnicas de Processamento de Linguagem Natural (PLN) no domínio específico da investigação policial de crimes de Lavagem de Dinheiro, analisando o desempenho de duas ferramentas de Reconhecimento de Entidades Nomeadas (REN), LSTM+CNN e Spacy, bem como identificar as possibilidades para trabalhos futuros.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+33368fd2cc71db825507c357,stil2019/long_paper_p134,pt,"Observa-se ainda, que o Auto de Qualificação e Interrogatório (Figura 1) possui um bloco de qualificação, contendo dados do interrogado, que o difere dos Termos de Declaração e Depoimento (Figura 2), onde a qualificação está inserida no texto corrido..",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3487f9c0e35ffb28d1f5732a,stil2019/long_paper_p134,pt,As principais classes de entidades identificadas estão abaixo ordenadas por relevância:.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+35b3a0dc0a0740bc2744417d,stil2019/long_paper_p134,pt,"Verifica-se que a classe Pessoa foi a que obteve o melhor resultado para as duas ferramentas (Figura 4), por outro lado, a classe Organização apresentou o pior, impactando significativamente para a medida-F geral (Figura 3).",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3adad5b02e3b6e5dfb9768c8,stil2019/long_paper_p134,pt,A opção por textos mais antigos se deu em razão do sigilo legal imposto às informações mais recentes.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3d02f8b5300f612ea51ff4c6,stil2019/long_paper_p134,pt,"Por outro lado, os experimentos para a classe Organização obtiveram os piores resultados.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3e65a3d3391adde04315f36e,stil2019/long_paper_p134,pt,Na Figura 5 são apresentados os resultados da medida-F separados por tipo de peça policial.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+42ebd1f5040c7bd7e7522c61,stil2019/long_paper_p134,pt,É ou foi indicado (para um cargo ou função).,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+4d976a0a2162d530e2d03f07,stil2019/long_paper_p134,pt,"Considerando a complexidade do delito em estudo e da identificação dos possíveis autores envolvidos na prática delituosa, combinado ao grande volume de dados provenientes dos materiais produzidos e apreendidos em uma investigação policial deste porte, verifica-se a importância da aplicação de técnicas de Processamento de Linguagem Natural (PLN) no auxílio às equipes de análise investigativa, em especial na identificação das Entidades Nomeadas (EN).",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+4e02b70c633c71230023cf1c,stil2019/long_paper_p134,pt,"Por exemplo, em notícias, nomes de pessoas, organizações e locais são entidades relevantes.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+5228c8d067d0a20ce51e3571,stil2019/long_paper_p134,pt,"Resultado detalhado de todo o experimento Nota-se na Figura 3 que o desempenho foi melhor com a utilização da ferramenta LSTM+CNN, apresentando uma medida-F de 0,68, contra 0,54 da Spacy.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+56a554e7b896ebcca764492c,stil2019/long_paper_p134,pt,"O dataset utilizado é composto por 15 peças policiais produzidas pela Superintendência da Polícia Federal no Rio Grande do Sul, entre os anos de 2010 e 2011.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+5aa180b143950018e6e55348,stil2019/long_paper_p134,pt,"Obteve-se uma média de 928 palavras em cada peça policial, e um total de.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+5bf2f3ff303330f3d2c02311,stil2019/long_paper_p134,pt,"Verifica-se um desempenho melhor na classe Pessoa, por outro lado, o pior desempenho foi verificado na classe Organização.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+5fdd50a9b6d2aab07f4dfd71,stil2019/long_paper_p134,pt,"Seis anos após o trabalho anterior, os autores publicaram um novo trabalho.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+6604a6376b5034bee39c3463,stil2019/long_paper_p134,pt,"Os autores acreditam que as vítimas e testemunhas se sentem inibidas ao relatar os fatos à uma autoridade policial, e que se os dados fossem relatados em texto corrido, de forma anônima, poderia conter maior detalhe e canalizar para uma maior elucidação dos crimes por parte das equipes investigativas.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+6af87573ce6cfa29d7cfc447,stil2019/long_paper_p134,pt,"É sócio somente no papel (laranja, p. ex.).",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+6bcf1027a7c2434f26cea36f,stil2019/long_paper_p134,pt,"No trabalho desenvolvido por, são abordadas as formas aberta e convencional de Extração de Informação em textos livres, onde os autores fazem uma comparação dos resultados das ferramentas, indicando uma maior eficiência nas ferramentas abertas.",ACADEMICO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+730425d3b9dfac7e4dc31d9e,stil2019/long_paper_p134,pt,"Como trabalhos futuros, visando aprimorar a tarefa de Reconhecimento das Entidades Nomeadas aplicada à investigação do crime de Lavagem de Dinheiro, sugere-se a anotação de um corpus específico para treinar as duas ferramentas e submetê-las à nova avaliação.",ACADEMICO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+75c05eb6a4f923520ebd772b,stil2019/long_paper_p134,pt,"As pessoas físicas e jurídicas foram substituindo o uso de documentos físicos por planilhas e aplicativos digitais, capazes de armazenar e processar um grande número de informações.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+7aa6b616c31c34fcaa7cb2a7,stil2019/long_paper_p134,pt,"As equipes de investigações, compostas por policiais especialistas nas áreas financeiras, necessitam de ferramentas tecnológicas capazes de analisar e extrair informações automaticamente, viabilizando o trabalho dos experts.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+7b1d24410cf4a21428a26174,stil2019/long_paper_p134,pt,"Com o crescente avanço tecnológico, as organizações criminosas estão cada vez mais se utilizando da tecnologia para o cometimento de crimes como o de Lavagem de Dinheiro.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+7b2644f98b84428dc6ca5a6b,stil2019/long_paper_p134,pt,"Posteriormente, os resultados poderão ser submetidos à tarefa de extração das Relações entre as Entidades Nomeadas, explorando o elo entre as entidades aqui identificadas.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+7b70b4079fbdd0c8e3a37fea,stil2019/long_paper_p134,pt,"Long short-term Memory (LSTM) bidirecional com uma Convolutional Neural Network (CNN), treinada com o corpus LeNERBR, um corpus anotado composto por textos jurídicos, extraídos de jurisprudências, e textos de legislações..",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+7c304fee04449c5e7eb2918e,stil2019/long_paper_p134,pt,Podese verificar que o tipo da peça não interfere significativamente no resultado.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+7d0f8382f3929dc943034b61,stil2019/long_paper_p134,pt,"Os principais ganhos no uso do sistema são apontados como sendo: melhoria no tempo de processamento de dados para manipular grandes quantidades de dados, melhoria no tempo de análise de conjuntos de dados complexos, e permitir que os usuários finais executem tarefas complexas com uma interface muito simples.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+80c48cdaf1d166b5d8f6154d,stil2019/long_paper_p134,pt,peça policial lavrada para a oitiva de testemunhas.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+80c7154ad1d4ccb876e9882a,stil2019/long_paper_p134,pt,"Pesquisa Foi realizada uma pesquisa, por meio de formulário digital, com especialistas da Polícia Federal que atuam diretamente em investigações de crimes financeiros, a fim de identificar quais são as principais informações presentes nas peças policiais que poderiam auxiliar a análise e a identificação de autoria e materialidade dos crimes investigados.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+82892b8bbe367386a1d722ba,stil2019/long_paper_p134,pt,"Verifica-se nos documentos produzidos em sede policial uma característica específica: as sentenças são delimitadas pela expressão “QUE”, que indica seu início, e finalizadas com um ponto-e-vírgula.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+8431457656ca81a3f6b0b812,stil2019/long_paper_p134,pt,"As peças policiais selecionadas foram submetidas à tarefa de anotação manual, seguindo os padrões utilizados em, e com o auxílio da ferramenta GATE [Junior and de Carvalho ], criando um corpus de referência para fins de avaliação.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+846908b3c84fb0ec91f67797,stil2019/long_paper_p134,pt,"Nas palavras de, no que tange às dificuldades encontradas na investigação do crime de Lavagem de Dinheiro, se destaca a dificuldade de visualizá-lo, pois não há uma vítima pontual e, tampouco, um único agente do delito.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+8ce5fcaabc765bf7c7d02a24,stil2019/long_paper_p134,pt,"Reconhecimento de Entidades Nomeadas Reconhecimento de Entidades Nomeadas (REN), segundo, é o problema de localizar e categorizar nomes importantes e nomes próprios em um texto livre.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+8d1bbdc0d5650d98d138bc4e,stil2019/long_paper_p134,pt,"Não se trata de uma simples coautoria, tampouco de uma quadrilha ou bando, mas sim de uma complexa estrutura de pessoas organizadas em torno de um objetivo comum.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+914528e92879cf8b9a46faa3,stil2019/long_paper_p134,pt,A Figura 4 apresenta os resultados da medida-F em relação às classes de entidades avaliadas.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+93cfdd3bae0ed1cae7128552,stil2019/long_paper_p134,pt,"Em relação à Localização, a ferramenta LSTM+CNN obteve melhor Precisão, enquanto a Abrangência foi superior na Spacy, sendo que o resultado da medida-F da LSTM+CNN foi levemente superior para esta classe..",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+98fc2459e6fcef2f96485cda,stil2019/long_paper_p134,pt,"propõe o desenvolvimento de uma ferramenta para coletar os depoimentos de vítimas e testemunhas de crimes, utilizando PLN para a extração de informações relevantes, visando auxiliar a análise investigativa.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+993a0ce30f05478e582ea8d2,stil2019/long_paper_p134,pt,A extração e estruturação de relações abertas entre entidades nomeadas é abordada no artigo.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+9d78e6d21e5b753c75307cb2,stil2019/long_paper_p134,pt,"Este trabalho apresenta o desempenho de duas ferramentas de Reconhecimento de Entidades Nomeadas (REN), LSTM+CNN e Spacy, aplicadas a um conjunto de documentos produzidos pela Polícia Federal brasileira em investigações de crime de Lavagem de Dinheiro.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+9f9723ca0c9f2ec41c6d2915,stil2019/long_paper_p134,pt,"Verifica-se o bom resultado das ferramentas para a classe Pessoa, sendo que a LSTM+CNN obteve desempenho superior nesta tarefa.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a06f8e52fd8b33da652a3675,stil2019/long_paper_p134,pt,"O corpus utilizado para treino foi o WikiNER em português, as bases provenientes do WikiNER são constituídas por diversos artigos da Wikipedia..",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a2f88f462246ffad5e41dec5,stil2019/long_paper_p134,pt,Fora avaliado o desempenho da ferramenta com diferentes métricas e apresentados os resultados experimentais com conjuntos de dados grandes e complexos.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a7215771a5920046b3f31aad,stil2019/long_paper_p134,pt,"Para tanto, tais agentes não precisam estar próximos ou agirem juntos.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+a774008e884f6413058a1c5f,stil2019/long_paper_p134,pt,"Para solucionar o problema na identificação de correlação entre os relatos anônimos e determinados crimes, os autores desenvolveram um sistema de suporte à decisões, combinando técnicas de processamento de PLN, medidas de similaridade e aprendizado de máquina, com o uso de um classificador Naive Bayes, para apoiar análises criminais e classificar quais relatórios criminais possuem relação..",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a8a009250fc35669be3879a1,stil2019/long_paper_p134,pt,"Spacy é uma ferramenta para PLN, de código aberto, escrita na linguagem Python, suporta mais de 33 línguas, possuindo 18 categorias de Entidades Nomeadas, sendo possível sua expansão.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+aa19523dfd8ad6899968ffd0,stil2019/long_paper_p134,pt,A estrutura é a mesma do Termo de Declaração.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+aafe25432979011d36f5d878,stil2019/long_paper_p134,pt,"Observa-se, ainda, que o tipo de peça policial submetido à avaliação não interferiu significativamente nos resultados.",ACADEMICO,ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+ad3bb4440315adda4d7e14f9,stil2019/long_paper_p134,pt,"Na Figura 6 são apresentados os resultados de todo o experimento, avaliando a Precisão, Abrangência e medida-F por peça policial e ferramenta.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+c24b68b4da45bbfd8ace69ac,stil2019/long_paper_p134,pt,"definem Entidades Nomeadas (EN) como sendo termos que visam restringir designadores rígidos, que incluem nomes próprios e certos termos naturais, como espécies e substâncias biológicas, além de expressões temporais e algumas expressões numéricas, como quantias em dinheiro e outros tipos de unidades.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+c27d88d43181e710e8b6892f,stil2019/long_paper_p134,pt,"Dessa forma, os autores indicam uma análise em relação aos objetivos pretendidos para a utilização da técnica mais apropriada.",ACADEMICO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+c2ed34669265b340a886ae12,stil2019/long_paper_p134,pt,"A pesquisa foi respondida por 24 policiais, sendo.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+c5244d17683515f9ad5f96c9,stil2019/long_paper_p134,pt,"Dessa forma, conclui-se que as técnicas e ferramentas de Reconhecimento de Entidades Nomeadas, propostas neste trabalho, estão aptas a contribuir com o trabalho investigativo no combate ao crime de Lavagem de Dinheiro, na medida em que oferecem a possibilidade dos policiais identificarem de maneira mais eficiente a rede de pessoas envolvidas no cometimento deste delito, dado o grande volume de dados a serem analisa dos.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+cb13fa8fd4d471f5f9e81a4b,stil2019/long_paper_p134,pt,"Os órgãos de segurança pública, em especial a Polícia Federal, arrecada um grande volume de dados digitais, provenientes de fontes abertas e materiais apreendidos (computadores, notebook, smartphone, servidores de email, etc.), que são armazenados e analisados a fim de se obter a materialidade e autoria do delito investigado, fins precípuos do polícia judiciária.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+d5de6d6fcaa4ecb9162bee54,stil2019/long_paper_p134,pt,"A pesquisa realizada com Policiais Federais identificou a classe Pessoa como sendo a mais importante para auxiliar as investigações de crimes de Lavagem de Dinheiro, por ser um crime que envolve uma complexa estrutura de pessoas organizadas, sem que para isso necessitem estar próximas ou agirem juntas.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+d67a89ed9c0d814e712a1689,stil2019/long_paper_p134,pt,Os resultados obtidos foram os seguintes: Figura.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+dfe4e60f82f0132193f3975c,stil2019/long_paper_p134,pt,"Analisando os resultados expostos neste trabalho, verifica-se que a ferramenta LSTM+CNN obteve um desempenho geral melhor que a Spacy, superando os resultados médios em todas as avaliações, exceto quanto à medida de Abrangência da classe Localização.",ACADEMICO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+e2167567c643cce48a7b87a3,stil2019/long_paper_p134,pt,É auxiliar (inconscientemente) ou foi usado.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+e374b87cbec4802a8bbbc205,stil2019/long_paper_p134,pt,"É sócio legal (em um contrato social, p. ex.).",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+e5d56e3a32b29f56704c8435,stil2019/long_paper_p134,pt,"Técnicas de aprendizado de máquinas têm sido muito utilizadas em PLN, como exposto no artigo em que as autoras utilizam o algoritmo Conditional Random Fields (CRF) para a tarefa de REN em corpora da língua portuguesa e avaliam comparativamente o desempenho desse método com outros sistemas, tendo como base o corpus do HAREM (avaliação conjunta na área do Reconhecimento de Entidades Mencionadas).",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+e84931274824334df0005b7a,stil2019/long_paper_p134,pt,Utiliza-se de aprendizado de máquina e modelos de redes neurais convolucionais.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+e8d540205457d40dd23b3746,stil2019/long_paper_p134,pt,"Em os autores apresentam uma ferramenta, denominada LES, desenvolvida com técnicas de PLN para auxiliar investigadores criminais na análise de grandes quantidades de informação textual de maneira mais eficiente e rápida.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+ea5d541534f56080d22802c4,stil2019/long_paper_p134,pt,"Foi aplicado o modelo CRF para a extração de qualquer descritor de relações expressando qualquer tipo de relação entre um par de entidades nomeadas (categorias Pessoa, Lugar e Organização).",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+ee9f577d6fe1dd5c6ce332b3,stil2019/long_paper_p134,pt,"Auto de Qualificação e Interrogatório (Figura 1): peça policial lavrada para a oitiva do indivíduo que é indiciado, quando há indícios suficientes que apontam ser este o autor do crime investigado.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+f2099f81f3210204b4006e15,stil2019/long_paper_p134,pt,"Das três peças citadas, esta 136 é a única em que a pessoa se compromete a dizer a verdade, sob pena de incorrer em crime de falso testemunho.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+f822dd22ac0f9064901fc096,stil2019/long_paper_p134,pt,"E, abaixo, os verbos que, segundo a pesquisa, possuem maior relevância para as investigações de crimes financeiros:.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+fa0b78468362383e1d8d471d,stil2019/long_paper_p134,pt,"Os autores identifica ram algumas dificuldades enfrentadas pelos analistas no uso de sistemas forenses para a investigação, como: tempo gasto para processar todos os dados apreendidos; os softwares forenses são incapazes de lidar com a enorme quantidade de dados de uma investigação; falha de software ao consultar os bancos de dados; tempo de espera inaceitável ao realizar uma consulta; muitos hits de busca para fazer a análise da evidência humanamente possível em muitos casos; e muita abordagem técnica na interface.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+04425485d6cefe2c5d9e329f,stil2019/long_paper_p200,en,"Since B2WReviews01 offers the exact text written by users, this corpus also offers rich material for those interested on outofvocabulary words, slang identification, or spellchecker tasks.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+0556484e34f3b21ac80a4e04,stil2019/long_paper_p200,en,"Reviews collection in Americanas.com After a product is successfully delivered to the customer, the company sends an email with a link to the product review form (Figure 2).",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+0a2e19475efeb30cefc9a0d9,stil2019/long_paper_p200,en,"Few different works can also be found about the use of product reviews in Portuguese, such as, a Master’s thesis on normalization and classification of products that uses the data from.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+0d7d4f0e7db13147603ced9f,stil2019/long_paper_p200,en,"d 3 product id integer unique product id 4 product name string product name 5 product brand string product brand 6 site category lv1 string product category first level 7 site category lv2 string product category second level 8 overall rating integer overall customer rating, from 1 to 5 9 recommend to a friend string answer to “would you recommend this product to a friend?”",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+0f4da3ddb19bafde1b97925f,stil2019/long_paper_p200,en,"Although digital companies count on several techniques to track customer activity and assess customer satisfaction ratings, analyzing product reviews often represents the easiest way to get customer feed back.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+100cefa6883d6e1c20c6410e,stil2019/long_paper_p200,en,"Thereunto, B2WReviews01 offers two different evaluation ratings, described in section.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+1110207e4f8d1c3476e5f058,stil2019/long_paper_p200,en,review text “Vocês estão de parabéns fez uma excelente entrega o produto chegou em perfeito estado gostei muito.obrigado.”,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+132601a87d8f34d1c9a44a0d,stil2019/long_paper_p200,en,"That is mostly because the review is frequently not about the product itself, but about a specific aspect of the customer purchase journey.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+17b06c4b278ee74d2dcfc175,stil2019/long_paper_p200,en,"For example, on the Americanas.com website, reviews are displayed in product pages, but only the latest 5 left by customers automatically appear on that page.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+17f5acaa575027b81b29a540,stil2019/long_paper_p200,en,"Polarity Classification Challenges Polarity classification is a subtask of sentiment analysis often done with corpora such as B2WReviews01, since such data offers not only the user text content but also a score that is supposed to express the user’s sentiment in relation to what s/he is writing about.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+18aaa1c5881915a4ba950ff9,stil2019/long_paper_p200,en,"By comparing these two rates, we found that the common approach of conducting sentiment analysis, based on a simplification over the 5 point scale, does not always reflect users’ sentiments about the product.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+19d9715b33a9eee587341151,stil2019/long_paper_p200,en,It is also possible to conduct a study on bias in reviews by joining and aggregating data.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+1b3828a67564772725df8259,stil2019/long_paper_p200,en,This is to say that this simplified analysis is often used because of technical issues and not based on what the data really shows.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+1dce58059b6ccb3cedcaf0aa,stil2019/long_paper_p200,en,The user pointed out that he preferred to only rate the product with stars and not be forced to write something about it.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+2022d72e926f54e484f8cf08,stil2019/long_paper_p200,en,"Although the Brazilian ECommerce Public Dataset by Olist is open, it is distributed in several files, so anyone who is interested in capturing very basic information, such as the amount of positive or negative reviews per geographical location information, or what is the average product rating for a given category, has to process, join, and aggregate data.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+20843ec59cd5f31f7302fe07,stil2019/long_paper_p200,en,Sentiment analysis is the task of assigning a sentiment (or a position) to the content of a 1 201 given text.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+21c11ef12e75324da2afa13e,stil2019/long_paper_p200,en,"B2WReviews01 is distributed as a commaseparated values file (.csv), each line representing one customer review.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+2210cc8771c296a33e166368,stil2019/long_paper_p200,en,"Moreover, B2W Digital plans to periodically release open reviews corpora, considering the relevance of such data and the difficulty in having established open data in Portuguese.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+23e4ee4b9c71175ea96d0df8,stil2019/long_paper_p200,en,"Corpus Description The B2WReviews01 corpus has 132,373 reviews, left by 112,993 different users regarding 48,001 unique products.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+276f18160a5c73e6828f3e44,stil2019/long_paper_p200,en,"These brands support more than 25,500 sellers trading on its digital platform.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+2783ed934ee4c207537710de,stil2019/long_paper_p200,en,"Product reviews often have complex information, related not only to the product that was purchased, but also to the online shopping experience, payment methods, or even the product delivery process.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+281dd15dc9dc5a37870162ac,stil2019/long_paper_p200,en,"As roughly pointed by, the simplification of these scores is often related to the computational feasibility/precision of a given model.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+29d59123538d5926acdbf572,stil2019/long_paper_p200,en,"In this example of a review scored as 5, one can see the language register present in many reviews.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+2aa29bd7361116fe909c72ef,stil2019/long_paper_p200,en,"Of course, this characteristic imposes several challenges for one interested in processing the corpus.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+2ed5f32fe27317f6a24bdff7,stil2019/long_paper_p200,en,"One can, for example, find easily how negative or positive reviews are distributed among age groups or which product categories receive more reviews from women or men.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+30626bc9f81e739abc9e524d,stil2019/long_paper_p200,en,"It suggests that, for production applications, the approach of analyzing the 5 point scale rate as a three level scale can lead to wrong conclusions.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+30a8c00471c5c206e43b8700,stil2019/long_paper_p200,en,"For Portuguese, the situation of freely available data is not great.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+30f56fd13654d0383076c303,stil2019/long_paper_p200,en,It is easier for an automated system to be correct when scoring a review among only three very different scores — and not among five slightly different classifications.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+328eec9909c12ec63df7cd01,stil2019/long_paper_p200,en,"Another corpus of reviews, collected from Mercado Livre, is the one used in, made available by its creators upon request.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3817b68ff4496901b6d51b9c,stil2019/long_paper_p200,en,"Examples and Discussion One of the main goals of this work is to provide a data collection of opinions left by customers, with which one can get perceptions of evaluations across different user profiles and product features.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+39c477cc2e562b87ee68a037,stil2019/long_paper_p200,en,"The median number of tokens per review is 16 tokens, while the minimum found is 1 token and the maximum.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+3df609ecfaf5718a53d93155,stil2019/long_paper_p200,en,"Here, we consider token as the content between two white spaces.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+3e9595ad35041ab8fc2b69cf,stil2019/long_paper_p200,en,"Although B2WReviews01 is mainly a product review dataset, we believe that important insights about the current language in use in the web register can be made, since Americanas.com customers are spread throughout Brazil and have different social backgrounds..",NARRATIVO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+44e954a3042e4069b0aa6e67,stil2019/long_paper_p200,en,"Today, the B2W Digital marketplace platform has three major brands in Brazilian ecommerce: Americanas.com, Submarino, and Shoptime.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+457007d0d0cca1bb6339a25d,stil2019/long_paper_p200,en,"Another dataset made available by a marketplace is the Rakuten 5 marketplace dataset, the major Japanese digital marketplace.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+45c896dd5800b59f0ce4e357,stil2019/long_paper_p200,en,"Therefore, one interested in the reviews considering the user profile will probably find more useful information in B2WReviews01.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+48f50c9219e5acf3a8ef42e1,stil2019/long_paper_p200,en,"This work aims to help fill this gap, presenting a new open corpus of product reviews in Brazilian Portuguese, the B2WReviews01.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+498dc0f4959b74163b8c560f,stil2019/long_paper_p200,en,13good: it sucks why cannot only give stars need to write something to evaluate whatafuck americanas change it.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+4ca5a734fd819828a6ff5bcf,stil2019/long_paper_p200,en,"Previous Works To the best of our knowledge, the biggest product review data available is the Amazon Customer Reviews Dataset 2, which was made available by the Amazon.com 3 website, containing more than 130M reviews in four different languages.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+4cef93c51b9f2554e24fd21b,stil2019/long_paper_p200,en,"As in the Amazon Customer Reviews Dataset the main rate associated with a review in B2WReviews01 is a 5 points scale rate, here called an overall rating.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+5130d2ec6d9affe6ca7b3519,stil2019/long_paper_p200,en,"For a company such as B2W Digital, being able to analyze and extract information from user reviews became a critical task.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+521c2e45f892c8e521c59a9f,stil2019/long_paper_p200,en,is another work on feature extraction and opinion classification from reviews obtained at the Carros na Web 8 blog.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+52959d873df0d0b6d425f87b,stil2019/long_paper_p200,en,"For those interested on sociolinguistics analysis, the present corpus offers a rich possibility of crossing reviewer information considering gender, age and geographical location.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+52ba44daeec9237ec352fd46,stil2019/long_paper_p200,en,Even a review that can be considered well written lacks diacritics.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+52cc79382671749a98562b28,stil2019/long_paper_p200,en,"How ever, as the examples show, the polarity of the text doesn’t always express the reviewer’s sentiment: Example 3 shows how the text content can be negative while the customer is seemingly satisfied with the purchased product.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+540a20fd369509452b07110a,stil2019/long_paper_p200,en,"Review analysis becomes especially relevant when the customer journey works as expected and, therefore, the customer does not need to contact Customer Service.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+55fe74e9e19f2e4cf4fca5ec,stil2019/long_paper_p200,en,"Each review has with 14 fields, described in Table 1. 8.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+584dc2f20ab2f194ba3f57bf,stil2019/long_paper_p200,en,"B2WReviews01 is available at b2wreviews01/ under the license CC BYNCSA 4.01, which means that licensees may only copy, distribute, display, work on and make derivative works and remixes based on it if they give credit to B2W Digital in the manner specified in this work.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+5b1573d9518e8f92be624f65,stil2019/long_paper_p200,en,"Although Olist and B2WReviews01 data can be seen as two datasets of the same nature, the Olist corpus has information related to payment methods, for example, which B2WReviews01 does not have, while our corpus offers more infor 2 3 4 5 6 7 mation about the reviewer, making her/his gender and birth year available, for example.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+5bdcb8c2dd2bbbd97c67ec79,stil2019/long_paper_p200,en,"It means that one can find offensive language, repeated reviews and reviews composed by only one word in the present data.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+648d5a7e67113063e2989eea,stil2019/long_paper_p200,en,Its first ecommerce brand was released in 1999: Americanas.com.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+65dd2a3ade228e0bcb4009b0,stil2019/long_paper_p200,en,All reviews submitted to the Americanas.com website are present in the corpus.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+67e276a2f4ed03c109f2c7cc,stil2019/long_paper_p200,en,"In the era of machine learning and big data, one of the biggest bottlenecks of Natural Language Processing (NLP) and Computational Linguistics (CL) is having open corpora available.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+6837bc748b84544454943afd,stil2019/long_paper_p200,en,"User reviews not only have a high impact on the reputation of products, sellers and services, but can also be seen as the first and most direct way to obtain feedback from customers.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+68c36550c97e02fb38331ca6,stil2019/long_paper_p200,en,"However, the user’s text is quite negative, but it is about the process of reviewing offered by Americanas.com, and not the product itself.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+68fcc693577be436ef430983,stil2019/long_paper_p200,en,"But it suggests that, for real case applications, this simplified analysis is not appropriate and that performing analyses based on what a model can do, and not based on data driven insights can lead to wrong perceptions of what your data actually says..",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+6b51b0b3ee632bc4cb73a0a4,stil2019/long_paper_p200,en,This analysis suggests that the typical approach of distributing reviews scored 4 and 3 as neutral can lead one to wrongfully analyze user sentiment.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+701ca96135d8063d465ce702,stil2019/long_paper_p200,en,"Aims and Usages B2WReviews01 is a corpus which contains such varied information, that it can be useful for several NLP/CL tasks.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+76ad9638767e9ff4ac35feff,stil2019/long_paper_p200,en,"The reviews present in B2WReviews01 have 3,160,781 tokens and 148,541 unique tokens10.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+7a2943ff40469d989bc34d21,stil2019/long_paper_p200,en,"Finally, licensees may use it for noncommercial purposes..",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+7b96442a0e961623669cd516,stil2019/long_paper_p200,en,Considering the two rates we have 11I liked the product: The noise is minimal and the wind is very strong at speed 2.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+7c7fee8cbcea85797cdc0253,stil2019/long_paper_p200,en,"We have the Brazilian ECommerce Public Dataset by Olist 7, which has 100k product reviews, collected from 2016 to 2018 by Olist, which is also one of the biggest sellers in the B2W Digital marketplace.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+810618dc9ac0346d0907f4ce,stil2019/long_paper_p200,en,"We did not preprocess the corpus to correct typos, for example.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+833c4502fcf64ebab320cd36,stil2019/long_paper_p200,en,Field Value submission date “20180318 06:10:10” reviewer id “ecd8648fee87789e041522b6d2e0ee5e22bcacb7(...)” product id 132326651 product name “Smart TV LED 48” Sony KDL48W655D com Conversor Digital 2 HDMI 2 USB WiFi Foto Sharing Plus Miracast Preta” product brand null site category lv1 “TV e Home Theater” site category lv2 “TV” overall rating 5 recommend to a friend “Yes” review title “Gostei muito da minha TV Smart.”,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+849604e04847fc4b0bfaca44,stil2019/long_paper_p200,en,"Conclusions and Future work This work introduced the B2WReviews01 corpus, a dataset composed by products re views and the metadata related to them submitted to the Americanas.com marketplace between January and May,.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+85a9dd0b7c52fc6cdf3bddba,stil2019/long_paper_p200,en,"Example of product and product reviews display on Americanas.com This corpus is a set of product reviews submitted to Americanas.com from January through May, 2018.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+86b312a773fed5acf7ff7edd,stil2019/long_paper_p200,en,"Therefore, different facts and opinions can be extracted from such a corpus, and classifying sentiment may not be enough to capture the content of reviews.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+8a2a7712155ab2ce6d31cda8,stil2019/long_paper_p200,en,“Casa e Construção” site category lv2 “Climatização” overall rating 5 recommend to a friend “Yes” review title “Gostei do produto” review text “O barulho e minimo e o vento é bem forte na velocidade 2” reviewer birth year 1987 reviewer gender “M” reviewer location “SP” Example.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+8d40f3989ab99bd5dcd22191,stil2019/long_paper_p200,en,These kinds of reviews are often not accepted to be displayed on the Americanas.com website.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+8f66c15e472a4d49b8a8a65b,stil2019/long_paper_p200,en,"B2W-Reviews01 offers rich information about the reviewer profile, such as gender, age, and geographical location.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+931b290dd8af20dfd1a16c64,stil2019/long_paper_p200,en,"B2W-Reviews01 contains more than 130k e-commerce customer reviews, collected from the Americanas.com website between January and May, 2018.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+98f3c0adc6e8fb56b3d0a68e,stil2019/long_paper_p200,en,"205 related to the user’s opinion, the user liked the product.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+99e27363b02bc0789317f087,stil2019/long_paper_p200,en,"Also, licensees may only distribute derivative works under a license identical (“not more restrictive”) to the license that governs the original work.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+9b7255c1d317df26fd668d72,stil2019/long_paper_p200,en,"Dual Camera 20MP+8MP dourado P9065” product brand null site category lv1 “Celulares e Smartphones” site category lv2 “Smartphone” overall rating 5 recommend to a friend “Yes” review title “bom” review text “que merdapq n pode so da estrela tem que escrever alguma coisa para avaliar koé americanas muda isso” reviewer birth year 1999 reviewer gender “M” reviewer location “SP” Considering these three examples, one can have a perception about the challenges this dataset imposes.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+a020fa2bf78f4e9a74f56afa,stil2019/long_paper_p200,en,"Reviews polarity classification following literature product to a friend, most of them included in the ‘neutral’ portion of the reviews: 31,837 users that rated the reviews 4 stars and 14,434 users that rated the reviews 3 stars recommended the product to a friend.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+a20ba33c1b61c9205d9be537,stil2019/long_paper_p200,en,"and, following many other works looking at corpora reviews also rated in a 5 point scale, argue that ‘it is better to only consider reviews rated from 0 to 2 as negative and only those rated 5 as positive.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a2a31e28da6434b5f2e4fc28,stil2019/long_paper_p200,en,"(“Yes”/“No”) 10 review title text review title, introduces or summarizes the review content 11 review text text main text content of the review 12 reviewer birth year integer reviewer’s birth year 13 reviewer gender string reviewer’s gender (”F” for female; ”M” for male) 14 reviewer location string reviewer’s Brazilian State, according to the delivery address Table.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+a4b3d5914b2f55b92d9b0fba,stil2019/long_paper_p200,en,Here we present a few examples from the corpus.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+a5639aa08288fb885d02c71b,stil2019/long_paper_p200,en,"Rates 3 and 4 could be positive, negative or neutral within the same universe (ambiguous) and should be discarded for polarity classification’.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+a5a98d86bc4365629f267f40,stil2019/long_paper_p200,en,"In particular, we are interested on topic modeling in reviews.",NARRATIVO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+a65812c4012c77ba1a8fb4cd,stil2019/long_paper_p200,en,"In this example, the field product brandhas its value set to null as it is not present in the database.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+a6d4d42a4f8b47862f2371c4,stil2019/long_paper_p200,en,"A particularly interesting subset of the Amazon Customer Reviews Dataset corpus is the work of, who produced the Sarcasm Amazon Reviews Corpus 4, a crowdsourced annotated corpus that contains both sarcastic and nonsarcastic reviews of the same product.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a957f20a679288b55bdc5841,stil2019/long_paper_p200,en,"Another click is required to display 5 more reviews, as shown in figure.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+aaacc1e0a6995c662021c879,stil2019/long_paper_p200,en,"The median number of tokens present in titles is 2, while the minimum found is 1 and the maximum is 30 tokens per title.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+ab95a280e12327435a7c7bfc,stil2019/long_paper_p200,en,"This example shows a typical case of offensive language and sarcasm being used, while the review is still positive.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b0295b85d855d3c995a7fece,stil2019/long_paper_p200,en,"It is relevant to know not only the reviewer’s sentiment, but also the object of this feeling.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b064ced91793be0d5313d71e,stil2019/long_paper_p200,en,"At least, this data can serve as a public and generic dataset, and further works interested on opinion mining and topic modeling of product reviews, among other subjects, could be compared and reproduced..",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b1039e3221b1a41a70bb4bfc,stil2019/long_paper_p200,en,"While there is a lot of information available on the internet, it is still difficult to have structured, high quality, curated data.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b1cbb776f9aaf305955f2653,stil2019/long_paper_p200,en,B2W Digital is a major ecommerce platform in Latin America.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+b3deb2fb7c84d3629c0834d0,stil2019/long_paper_p200,en,"The user names, identification codes, and nicknames were anonymized, but a uniqueuser idwas kept to make identification of all reviews written by the same user possible.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b45d87f05a21258b258ce8c2,stil2019/long_paper_p200,en,"Since we release the reviews exactly as they were written in the B2WReviews01 corpus, one can find all kinds of noisy usergenerated texts: simple ty pos, abbreviations, internet register and a vast amount of constructions hugely influenced by orality.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+b934dc153a72feb1c74f6c9c,stil2019/long_paper_p200,en,"The review form consists of an overall rating of the product ranging from 1 (bad) to 5 (excellent), a question on whether the customer recommends the product, a review title and the review text.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+ba033823a2a44db447874439,stil2019/long_paper_p200,en,"Of course, future analyses of this case need to be carried out to really confirm that the cited approach of analyzing scored reviews is not the best.",NARRATIVO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+ba92ff8ecea5ab3f6743a211,stil2019/long_paper_p200,en,"In particular, customer product reviews represent a difficult information source for web crawlers, since there is no standardization on how to represent them on ecommerce websites.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+bfe10ec8c3a4ed19317234de,stil2019/long_paper_p200,en,"Therefore, polarity text classification, which is a task on its own, is not a forward way to get the sentiment of the customer and, if available, other information about the customer and the review can be used together to better understand customer sentiment about the product or her/his experience.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+c476203d54138bbbb6759f05,stil2019/long_paper_p200,en,"uses reviews collected from the Ebit services webpage to extract features and polarity from users’ feed backs, but the used corpus is not available.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+c4dbe6f0f71041522ea95870,stil2019/long_paper_p200,en,"In all these cases, the product is rated as a5 star product..",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+c51b5cd66c84300530d0d1d5,stil2019/long_paper_p200,en,Another experiment we leave as future work is the analysis of polarity reviews started in section.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+c7b3853ebc5aaf2f8898fe6f,stil2019/long_paper_p200,en,"User attributes also include their gender, birth date and geographical location, making this corpus particularly interesting for social analysis of ecommerce customer behavior.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+cc7832db826f014434e1b76b,stil2019/long_paper_p200,en,"For real world applications, dealing with topic modeling, user intent identification and feature extraction also become necessary.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+cd86fdb5f2098f6e67c6b7f4,stil2019/long_paper_p200,en,All fields are required and the review text must have at least 50 characters.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+ce44628c7b35ca3bc0835654,stil2019/long_paper_p200,en,Rakuten offers some 64M reviews in Japanese available upon request6.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+d2aa0ae47dfbf82b2999cb6b,stil2019/long_paper_p200,en,"B2WReviews01 has both the review text and the metadata related to each review: dates and times, ratings, geographical locations and ages of reviewers.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+d5354d73bc3076acf3b1ebf9,stil2019/long_paper_p200,en,"The reviews were collected from January to May,.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+d582412c8778142c2d92d856,stil2019/long_paper_p200,en,"One can naively think that classifying opinions using user generated text content can be enough to tackle the problem of analyzing users’ perceptions of products, but many times the text content does not match the rate given by the user.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+d75390a0221ccebff6e290f2,stil2019/long_paper_p200,en,"However, collected data is also not available.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+db260274722fe20aaa3d7b1e,stil2019/long_paper_p200,en,"In this example, we see a typical case of difficulty when processing the lack of diacritics in Portuguese: we miss the distinction of two of the most used words in Portuguese: ‘e’ (and) and ‘é’ (is).",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+db4080821b9e708dfdd456c2,stil2019/long_paper_p200,en,"A task as simple as lemmatizing the data becomes a complex task when several kinds of mistakes, registers and typos appear indistinctly in the corpus.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+db6462f6f50773d1b0159a5f,stil2019/long_paper_p200,en,"also works on sentiment analysis using reviews collected from Amazon.com and Buscapé9, but, yet again, the used corpora are not available.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+dc3fef6efd4cd1d3c5675a5b,stil2019/long_paper_p200,en,"In Example 1, the review is about the product, in Example 2, the review is about the delivery and finally, in Example 3, the review is about the process of writing a review.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+dda182ff20c2bd6e00b6cd93,stil2019/long_paper_p200,en,12I liked very much my Smart TV: Congratulations you made an excellent delivery the product arrived in perfect condition I enjoyed it very much.thank you.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+e02f1dba5289b68b18666857,stil2019/long_paper_p200,en,"However, when we consider the field recommend to a friend, we see a unexpected, but complementary information: 72.8% of the customers actually recommend the Negative (12) 35,758 27.01% Neutral (34) 48,660 36.76% Positive (5) 47,955 36.23% Table.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+e0557eef02effcd25ff33a7a,stil2019/long_paper_p200,en,"This paper describes B2W-Reviews01, an open corpus of product reviews.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+e29ac95b375132afdacfb26b,stil2019/long_paper_p200,en,One can also find offensive language and sarcasm.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+e325ccb33aa535290811f1cf,stil2019/long_paper_p200,en,"We also plan to have a smaller part of the data annotated for sarcasm, following, since detecting sarcasm in Portuguese is still an open task and B2W Reviews01 offers a rich content for it.",NARRATIVO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+e402f52b70d3648a0ae29994,stil2019/long_paper_p200,en,The first that comes to mind is probably sentiment analysis.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+e43569f2a6a8cdee48ef3c03,stil2019/long_paper_p200,en,"Also seen as a feature extraction task, knowing the topic of the review — what the review is actually talking about: the delivery process, the whole user experience when buying in the marketplace, the product itself or a specific feature of it, for example — is a critical task for B2W Digital, since mining the opinions of users only becomes relevant when one can figure out what the opinion is about.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+e8af8c8df5ff0c0ddf1acf2e,stil2019/long_paper_p200,en,We leave several tasks as future work.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+f164b44f6b63a962648c0b9d,stil2019/long_paper_p200,en,The main goal of this work is to describe an open and freely available dataset of product reviews that can be useful for further works interested on different NLP/CL tasks that can use such data.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+f29b6bf1de7461a45bc3c38f,stil2019/long_paper_p200,en,"This form can also be reached from the product page, so that any customer can write a review anytime, without needing to have bought the product on Americanas.com.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+f458e42aa6b9e5dea44f8892,stil2019/long_paper_p200,en,"So, this means that this resource is richer than one could get crawling the Americanas.com website.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+f727a47c3a828c3f194fc5da,stil2019/long_paper_p200,en,"Considering the amount of work done in information extraction, customer review analysis, and the fact that most of the works use different, not always available, corpora, we believe B2WReviews01 can be really useful for the NLP Portuguese community.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+f8aef920490730f090359a3b,stil2019/long_paper_p200,en,"While computational models for classification work better when we have few and very distinct categories, if the final result of the carried out analysis does not represents a trustworthy conclusion that can be effectively applied to a business model, it would be better to invest more on augmenting the precision of said models before applying the output results to the business case we are interested in.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+fc71b1649ccb4d6aa59b31cf,stil2019/long_paper_p200,en,"The corpus also has two different review rates: the usual 5 point scale rate, represented by stars in most e-commerce websites, and also a ‘recommend to a friend’ label, a ‘yes or no’ question representing the willingness of the customer to recommend the product to someone else.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+fcb1e58dca6781f9d4e8aff4,stil2019/long_paper_p200,en,"Although customer generated data is often seen as a valuable byproduct of on line companies, few of them actually notice the value of making this information generally available.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+0080bc9d6ad38b1ab1f1e372,stil2019/long_paper_p86,pt,Como parte desta implementação foi adaptado para Português o QAS desenvolvido por que é limitado a textos em Inglês.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+014d1df810d22aeae9c55959,stil2019/long_paper_p86,pt,"Ao final, foram selecionados os principais sistemas de OIE com suporte a textos escritos na língua portuguesa.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+016372897ef2c3adcf638425,stil2019/long_paper_p86,pt,"Diante este cenário, este trabalho apresenta um benchmark para avaliação extrínseca para sistemas de OIE em textos da língua portuguesa.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+0499c4d1aee0099a0fa1cb8b,stil2019/long_paper_p86,pt,Este treebank é composto por sentenças-fonte associadas a perguntas e respostas em português.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+060f41b0135c766a6be6964c,stil2019/long_paper_p86,pt,"Esta nova abordagem rejeita extrações que seriam anotadas como corretas por estarem presentes nas sentenças, mas não serem informativas, ou seja, não são úteis para responder perguntas.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+0cd221e7f17718ffc82926db,stil2019/long_paper_p86,pt,Para utilizar a tarefa de respostas automáticas a perguntas como método de avaliação de sistemas de OIE é necessária a existência de um golden set de perguntas e recursos textuais que sejam aplicáveis à avaliação.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+0ce910d81835c8011399d3fa,stil2019/long_paper_p86,pt,A Seção 4 detalha a configuração do experimento realizado.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+0d397ebac1e7854b83189d9e,stil2019/long_paper_p86,pt,"Os experimentos iniciais de avaliação de sistemas de OIE apresentam resultados coerentes com outras avaliações para tais sistemas na literatura, a exemplo de que apresenta os melhores resultados contra os demais sistemas por meio de uma avaliação intrínseca.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+0fb3893c7c272782c41883bd,stil2019/long_paper_p86,pt,Na Figura 3 estão apresentados os valores de precisão e recall obtidos por cada um dos sistemas..,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+1574fe92bc67ea0b47f22589,stil2019/long_paper_p86,pt,"Para isso, um QAS foi adaptado para Português.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+1f0b46bed8728a1da505bfac,stil2019/long_paper_p86,pt,Embora aqui seja importante salientar que o conjunto de dados criado neste trabalho é pequeno e isso pode ter influenciado nos resultados.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+29ec8c0257e4019f89e62341,stil2019/long_paper_p86,pt,"A partir do processamento automático do conjunto de dados anotados denominado QA SRL, os autores em construíram um benchmark para sistemas de OIE.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+2c6ea90d34d7f4328d28c4c5,stil2019/long_paper_p86,pt,Washington acompanhou os movimentos de Saddam desde a primeira hora.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+2d20112b82a04626205a345c,stil2019/long_paper_p86,pt,"Os sistemas de OIE foram avaliados utilizando a versão revisada do treebank, aqui denominado CINTILQATreebankv2.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3225c6adb510766babaaa7ba,stil2019/long_paper_p86,pt,"Normalmente, essas avaliações são realizadas por duas métricas: número de fatos extraídos e precisão de extração.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+3285311098a223d5a62cee33,stil2019/long_paper_p86,pt,"Ou seja, não apresentam informações úteis para alguma solução computacional.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+331efdbe30e5c1e7d19c9983,stil2019/long_paper_p86,pt,A métrica recall é calculada com base na relação de respostas corretas e respostas esperadas (Equação 2) do QAS.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+332673d72213e25345f737b6,stil2019/long_paper_p86,pt,"Das 111 perguntas foram identificadas cerca de 57 perguntas que não possuíam respostas ou a mesma não podia ser obtida por uma extração da sentença, como a pergunta 3 da Tabela.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+33bbfd95bf14e0bdbd79c63b,stil2019/long_paper_p86,pt,A Seção 3 descreve o QAS adaptado para Português.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+3691d12491ddaf31b6103193,stil2019/long_paper_p86,pt,"Ao usar as extrações manuais feitas pelos anotadores, o sistema obteve uma precisão de 79% e recall de 76%.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+375a7b63f42626523ebf25d8,stil2019/long_paper_p86,pt,"Adicionalmente, foi realizada a revisão de um conjunto de dados para esta avaliação.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3bda284112680ec7cd97a3a7,stil2019/long_paper_p86,pt,Segundo as avaliações de sistemas de OIE se concentram na abordagem intrínseca por meio da verificação manual de uma porção de fatos extraídos pelos sistemas.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3c8f6e27c89d6413495cb295,stil2019/long_paper_p86,pt,Nesta avaliação foram considerados somente como fonte de dados os fatos extraídos manualmente pelos anotadores.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+3d305ce266645151284ddd8c,stil2019/long_paper_p86,pt,Estes valores indicam o grau de confiança do benchmark em relação aos resultados que foram obtidos dos sistemas de OIE posteriormente avaliados.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+43875216d9399b3ee313f9ee,stil2019/long_paper_p86,pt,"Do conjunto de 111 perguntas disponíveis, os anotadores identificaram que somente 102 perguntas diferiam de forma significativa em seu conteúdo, havendo variações não significativas como as perguntas 1 e 2 da Tabela.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+43d19202af499d42b9f10155,stil2019/long_paper_p86,pt,Outra questão ainda sobre a coerência deste resultado é o fato de sistemas baseados em AD obterem resultados melhores que aqueles baseados em AR.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+4a97bcf5c10d7d4aaf0877db,stil2019/long_paper_p86,pt,Este novo recurso de avaliação foi construído sobre um QAS baseado em fatos extraídos por algum sistema de OIE.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+5297a6039f7db3b21148423e,stil2019/long_paper_p86,pt,"Em seguida, essas tuplas geradas são comparadas com as tuplas extraídas dos sistemas de OIE.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+53006f0d21b13b5c1c71b757,stil2019/long_paper_p86,pt,Algoritmos de part-of-speech tagger e Noun Phrase/Verb Phrase Chunker..,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+57d81e18e3e049ea99a86112,stil2019/long_paper_p86,pt,O consumo foi muito grande e o carro não andava.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+58485d35a41d8c44487be532,stil2019/long_paper_p86,pt,"Dentro da perspectiva de uma avaliação intrínseca, um possível método de avaliação pode verificar a presença dos fatos extraídos por um sistema de OIE em relação a um conjunto dourado (golden set).",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+5ae20ee6e2b3bb1b9ac14e36,stil2019/long_paper_p86,pt,Resultados de precisão e recall (em percentual) para os sistemas de OIE avaliados utilizando o conjunto de dados CINTILQATreebankv2.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+5d70415b4bc481fadfbda4a6,stil2019/long_paper_p86,pt,Os resultados apresentados neste trabalho estão em acordo com dados apresentados em trabalhos anteriores.,ACADEMICO,ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+5dd30daec28527caa1a2520a,stil2019/long_paper_p86,pt,A métrica precisão é calculada com base na relação de respostas corretas e expectativa de respostas corretas (Equação 1) do QAS.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+619602b354a055e8ecb4ea4a,stil2019/long_paper_p86,pt,Para atender essas necessidades foi considerado o CINTILQATreeBank como recurso base para este benchmark.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+622a8c241a1dbc1f1fa1500d,stil2019/long_paper_p86,pt,"Como pontuado por Xavier et al., a noção de informatividade não é bem definida nos estudos sobre OIE.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+625d184ebea3cd490d103bf3,stil2019/long_paper_p86,pt,"A: demissão de o líder de os sérvios de a Bósnia Q: Dentro de quanto tempo, Hong Kong voltará a ser administrada por Pequim?",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+6407d9de6ef9181b906e5654,stil2019/long_paper_p86,pt,"A razão principal deste problema é a falta de contexto dos fatos extraídos, visto que muitos deles só tem significado no contexto do texto ao qual foram extraídos.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+6469a18de172f31c0353f694,stil2019/long_paper_p86,pt,"Ao utilizar um QAS para avaliar, o método representa uma aproximação a real necessidade dos usuários: obter informações úteis..",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+65c143dd629952d6e205970e,stil2019/long_paper_p86,pt,A partir de um Sistema de Pergunta e Resposta (QAS – do Inglês Question and Answering System) baseado em fatos extraídos de textos foi verificada a utilidade de sistemas de OIE.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+67dfc1a30a9bb9ac15c653f8,stil2019/long_paper_p86,pt,A Seção 5 analisa os resultados dos experimentos e as conclusões são descritas na Seção 6..,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+6b12712b7792bdf169f20ca8,stil2019/long_paper_p86,pt,"determinadas restrições, tais como a necessidade de: (i) as respostas poderem ser encontradas nos recursos textuais associados; (ii) as resposta poderem ser encontra das sem necessidade de profunda manipulação das extrações se aplicarmos um sistema de OIE usual; (iii) as perguntas possuírem diferentes naturezas (i.e. factoides, sim/não, explicação, etc.) e tratar de domínios distintos.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+6b211425d2bd51681a440891,stil2019/long_paper_p86,pt,"Na versão atual do benchmark, por exemplo, não foram consideradas questões passíveis de resposta por meio de inferência, já que o QAS utilizado não suporta este recurso.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+6b4c40096c62212742f6457b,stil2019/long_paper_p86,pt,"Ou seja, primeiro deve-se verificar o desempenho do recurso criado, antes de avaliar os sistemas de OIE do estado da arte.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+72f210b127d354a41338bce6,stil2019/long_paper_p86,pt,A Extração de Informação Aberta (OIE – do Inglês Open Information Extraction) é um paradigma que permite a descoberta de fatos em um corpus grande e heterogêneo de documentos.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+784628b6c697f585fba2f2b6,stil2019/long_paper_p86,pt,As métricas de avaliação utilizadas para avaliar o desempenho do QAS foram precisão e recall.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+7a9d6f20cebdd072254959c2,stil2019/long_paper_p86,pt,O restante deste trabalho está organizado da seguinte maneira: a Seção 2 apresenta os trabalhos relacionados.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+7f6bc83da1b3d2f43fe74ce9,stil2019/long_paper_p86,pt,O benchmark desenvolvido neste trabalho segue o fluxo descrito na Figura 1.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+84f4f88d8efeef3d390a8dbb,stil2019/long_paper_p86,pt,Na construção deste benchmark a primeira avaliação é do próprio recurso em si.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+8c64addb842e08c55062edd9,stil2019/long_paper_p86,pt,"Cada anotador, dada a pergunta e uma sentença associada presente no CINTIL QATreebank, realizou a extração de um fato em formato de tupla t = (arg1, rel, arg2) que corresponde a uma informação que responde a pergunta.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+8e43163e33035a41294c0f8a,stil2019/long_paper_p86,pt,Os autores em apresentaram os desafios e as dificuldades para a construção deste tipo de recurso.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+93a246e72b525c96eb1e722c,stil2019/long_paper_p86,pt,"Apesar do senso comum indicar que uma abordagem pode gerar sistemas melhores que a outra, o tamanho do conjunto de dados e a proximidade dos resultados obtidos por alguns dos representantes de cada uma das abordagens, fragilizam a confirmação desta ideia..",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+99dd46e6527cb64e4538acd9,stil2019/long_paper_p86,pt,A diferença percentual de 20%entre precisão e recall do sistema melhor avaliado (DptOIE) e o pior (InferPortOIE) caracteriza o melhor desempenho dos representantes das abordagens utilizadas nos sistemas de OIE na avaliação proposta.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+9a91614e1b6de6821c0c9429,stil2019/long_paper_p86,pt,"Embora os resultados apresentados não indiquem a inviabilidade da construção de tais recursos, garantir a qualidade e a utilidade dos fatos extraídos durante a tarefa de anotação é um grande desafio a ser solucionado.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+9b5e06d5b7408d7d6e288c33,stil2019/long_paper_p86,pt,Revisão manual de um conjunto de dados utilizado no processo de avaliação.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+9ba00e09cfa92076a07aa6e2,stil2019/long_paper_p86,pt,Essa verificação manual da precisão pode está sujeita a vi és.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a13ade9697090e92d2c9a310,stil2019/long_paper_p86,pt,"Adicionalmente, pretende-se também adaptar o benchmark para utilizar outros QAS.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a39f467cf0eecadbec36a986,stil2019/long_paper_p86,pt,Cada sistema foi utilizado individualmente como fonte de dados para as respostas o que permitiu avaliar precisão e recall para cada um dos representados do estado da arte..,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a4a74d8a2c0bba74112cc029,stil2019/long_paper_p86,pt,1O fato extraído está de acordo com a sentença utilizada para realizar a extração..,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+a548efed3bd277957b099bf0,stil2019/long_paper_p86,pt,"Após isso, foi realizada uma avaliação manual de todas as perguntas presentes no treebank.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+a78126c953c1cd1bece57b89,stil2019/long_paper_p86,pt,As avaliações intrínsecas realizadas nos trabalhos da área não permitem uma comparação direta entre os resultados destes estudos.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+aca7c5b54ebc13fdacd0100e,stil2019/long_paper_p86,pt,"Logo após, a questão relacionada a sentença é recuperada do banco de questões.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+b031fd4ebdb635c574131e12,stil2019/long_paper_p86,pt,"Apesar do conjunto de dados utilizado representar uma pequena amostra, estes dois grupos de resultados sugeram uma maior utilidade dos sistemas baseados em AD.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b27feac3421e05569d4fc566,stil2019/long_paper_p86,pt,A avaliação de sistemas de Extração de Informação Aberta (OIE – do Inglês Open Information Extraction) é uma tarefa difícil.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b384d3d4bbc7a02b51695982,stil2019/long_paper_p86,pt,"Porém, quando se compara os resultados do ArgOE (um sistema mais velho baseado em AD) e o PragmaticOIE esta conclusão perde força pela proximidade dos valores de precisão e recall..",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b3abc056d33d47078da4deb1,stil2019/long_paper_p86,pt,Neste trabalho foi construído um benchmarch para avaliação deste tipo de sistema para a língua portuguesa.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+b68e7b7e316fcd0fa0f52836,stil2019/long_paper_p86,pt,"Porém, a construção de tais recursos apresentam muitos desafios para esta área.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+bd436c97345dbec8ea47cda0,stil2019/long_paper_p86,pt,Quem é que acompanhou os movimentos de Saddam desde a primeira hora?,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+bf6b8ebd8ab1a8427f4edd46,stil2019/long_paper_p86,pt,Foi utilizada a lista de stopwords para o português da biblioteca NTLK no Python 2.7..,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+c2291408d24a5e770f8eec59,stil2019/long_paper_p86,pt,A informação extraída é avaliada pela sua capacidade de responder automaticamente perguntas sobre o texto.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+c23140d1df9d55be7e6d5be4,stil2019/long_paper_p86,pt,"Apesar do método de seleção de respostas do QAS utilizado ser simplório e não tratar fenômenos complexos como compreensão de questões, o uso de tal método não se apresentou como uma limitação.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+c8c1b46090d77ce46e330ddf,stil2019/long_paper_p86,pt,Os autores em propõem uma nova abordagem de avaliação extrínseca de desempenho de sistemas de OIE baseada na informatividade dos fatos extraídos.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+ca1ab0e5f34f778cab1ebdfc,stil2019/long_paper_p86,pt,Avaliar a informatividade das extrações de um sistema de OIE não é uma tarefa trivial.,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+ca5ea85df4bb5cd4f29fb6ce,stil2019/long_paper_p86,pt,Avaliação dos sistemas de OIE do estado da arte para Português utilizando o benchmark desenvolvido.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+cbcaac67c388e90005d87bc7,stil2019/long_paper_p86,pt,"O conjunto final de perguntas (denominado aqui CINTILQATreebankv2) foi constituído de 45 perguntas (Q), cada uma associada a uma sentença (S) e uma extração (T) que pode ser utilizada para obter uma resposta (A), como na Figura 2.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+cbeca0994684ad1676560340,stil2019/long_paper_p86,pt,O sistema gera para cada predicado anotado no QASRL uma tupla expressando cada elemento do produto cartesiano de respostas (excluindo os pronomes) para as perguntas sobre esse predicado.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+ce744d75c8c739f6b13ef083,stil2019/long_paper_p86,pt,"Ao final, o sistema DptOIE, baseado em Análise de Dependência, apresentou os melhores resultados de precisão e recall.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+d1eed9dc1f60b75dbdf55f9d,stil2019/long_paper_p86,pt,"Uma resposta é considerada correta, se contém todas as palavras da resposta esperada no conjunto de dados.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+d1f2b59eb289efcf0bcfa7ee,stil2019/long_paper_p86,pt,"Assim, o método desenvolvido de identificação de resposta por sobreposição lexical pareceu bem justificado para a aplicação deste trabalho.",NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+d2954cb152c572210f7d1cf7,stil2019/long_paper_p86,pt,Os sistemas de OIE não necessitam de pré-especificação das relações o que permite a execução da tarefa sem treinamento específico para algum domínio.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+d4e960e388e9e05e550cbd16,stil2019/long_paper_p86,pt,A proposta é diversificar as abordagens entre QAS de modo a analisar os sistemas de OIE em diferentes competências.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+d831ff7e9d1a59b511287de7,stil2019/long_paper_p86,pt,No desenvolvimento deste trabalho são consideradas como as principais contribuições: • Adaptação de um QAS em Inglês para responder perguntas na língua portuguesa.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+d9eccc95f53cf0055ffba301,stil2019/long_paper_p86,pt,"Se o fato extraído contém sobreposição de mais de 60% das palavras da pergunta, excluindo-se stopwords 2, é considerado um fato correspondente e a resposta é dada pelo argumento ou descritor da relação com a menor sobreposição com a pergunta.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+da09ebeafe191f3d4881c9c4,stil2019/long_paper_p86,pt,O último passo é analisar se a resposta foi de fato a resposta esperada.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+dde7cb004f3842a528bf434f,stil2019/long_paper_p86,pt,"Conclusão e Trabalhos Futuros Neste trabalho, foi proposto um benchmark de avaliação extrínseca de sistemas de OIE do estado da arte para língua portuguesa a partir de um QAS.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+e578ea9ae57b5a2b2d5f0118,stil2019/long_paper_p86,pt,"Nesta fase, a correspondência lexical entre as extrações e a pergunta é realizada.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+e7983376a642a14909fb7c6e,stil2019/long_paper_p86,pt,Os trabalhos na área como utilizam este termo para definir pedaços úteis da sentença que são utilizados como argumentos dos fatos extraídos.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+e8262979d877786bf3e064e2,stil2019/long_paper_p86,pt,"Além disso, ainda não há um consenso em relação as métricas e o método ideal para avaliar ou comparar os resultados de diferentes sistemas de OIE.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+e86ef50d874913edcc91fbf5,stil2019/long_paper_p86,pt,"Outro problema apontado pelos autores em é que uma parte considerável dos fatos extraídos, apesar de corretos 1, possuem baixa informatividade.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+eb77c16f011c327a5e4422dc,stil2019/long_paper_p86,pt,Os dois sistemas pior avaliados no cenário proposto também pertencem a uma categoria específica: utilizam Análise Rasa 4 e regras manuais para extrair fatos das sentenças.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+ecb16015ae2b8ebba469013e,stil2019/long_paper_p86,pt,Estes três sistemas se caracterizam por utilizarem Análise de Dependência (AD) na identificação de cláusulas3 e regras manuais para extrair os fatos das sentenças.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+ed33029e0b441079ff092692,stil2019/long_paper_p86,pt,"A partir do banco de sentenças, um sistema de OIE é executado em uma determinada sentença para extrair fatos.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+ed7a5ffadcd235bd6a5b26b0,stil2019/long_paper_p86,pt,Esta proposta apresenta uma desvantagem com origem no recurso utilizado que está restrito a predicados explícitos.,ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+ee4bb15d59c709004694b9cb,stil2019/long_paper_p86,pt,"Uma vez que OIE se propõe a extrair todas as possíveis informações da sentença, quanto menor a quantidade de manipulações da pergunta e das extrações realizadas pelo sistema for necessária, menor o erro do método, o que resulta num maior grau de confiança para a avaliação dos sistemas de OIE.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+f4d2ee81a48337946550db80,stil2019/long_paper_p86,pt,"Com o intuito de avaliar sistemas de OIE, alguns trabalhos na literatura preocuparam-se em criar benchmarks que podem ser usados para a avaliação intrínseca.",ACADEMICO,NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+f6fd816dbe325abc97924390,stil2019/long_paper_p86,pt,"O CINTILQATreebank é constituído de 111 perguntas de diferentes tipos gramaticais, com respostas distribuídas entre 8 classes semânticas diferentes, sendo construído de forma automatizada sobre o CINTILTreebank.",DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+"
+f779266aa9b55328c7d9c172,stil2019/long_paper_p86,pt,"Além disso, medir a utilidade deste tipo de sistema e a qualidade dos fatos extraídos é um problema em aberto na área.",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+f9a95d2d90efd5565337e813,stil2019/long_paper_p86,pt,Quem acompanhou os movimentos de Saddam desde a primeira hora?,NARRATIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+"
+fb26bb8b67b97e8259b90063,stil2019/long_paper_p86,pt,"Trabalhos Futuros Como trabalhos futuros, pretende-se aumentar o conjunto de dados utilizado com o intuito de aumentar a representatividade, adicionando perguntas para sentenças retiradas de textos de estilos variados (jornalísticos, artigos científicos, enciclopédias etc).",ACADEMICO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",NARRATIVO,"NARRATIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"
+fdada25745a65bddd898bcd9,stil2019/long_paper_p86,pt,Fluxo do benchmark proposto para avaliação de sistemas de OIE adaptado de.,DESCRITIVO,DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",DESCRITIVO,"DESCRITIVO<|im_end|>
+",ACADEMICO,"ACADEMICO<|im_end|>
+"

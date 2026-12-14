@@ -1,0 +1,23 @@
+{
+  "train_original": {
+    "ACADEMICO": 553,
+    "NARRATIVO": 172,
+    "DESCRITIVO": 375
+  },
+  "train_balanced": {
+    "NARRATIVO": 367,
+    "ACADEMICO": 367,
+    "DESCRITIVO": 367
+  },
+  "validation": {
+    "DESCRITIVO": 126,
+    "NARRATIVO": 89,
+    "ACADEMICO": 146
+  },
+  "dropped_overlength": {
+    "train": 0,
+    "val": 0
+  },
+  "max_steps_each": 414,
+  "precision": "lora"
+}

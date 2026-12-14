@@ -1,0 +1,13 @@
+{
+  "test_total": 300,
+  "test_labels": {
+    "ACADEMICO": 139,
+    "NARRATIVO": 61,
+    "DESCRITIVO": 100
+  },
+  "model_digests": {
+    "base": "3124f7ee147545dcff28a3b649a8e62e6a2866ec93b4b6701596040f7b827be9",
+    "unbalanced": "24146cb277e01375604a5cb52f9a1119c014867b48a77da90b329b87360dd419",
+    "balanced": "0e02c34ea441c97569d6e02149ae3672c17b208f795969835e2b67f56ece71a0"
+  }
+}

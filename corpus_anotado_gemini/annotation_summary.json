@@ -1,0 +1,66 @@
+{
+  "annotator": "gemini-4-neon",
+  "total": 1761,
+  "splits": {
+    "train": {
+      "total": 1100,
+      "labels": {
+        "ACADEMICO": 553,
+        "NARRATIVO": 172,
+        "DESCRITIVO": 375
+      },
+      "by_language": {
+        "en": {
+          "ACADEMICO": 243,
+          "NARRATIVO": 107,
+          "DESCRITIVO": 172
+        },
+        "pt": {
+          "NARRATIVO": 65,
+          "DESCRITIVO": 203,
+          "ACADEMICO": 310
+        }
+      }
+    },
+    "val": {
+      "total": 361,
+      "labels": {
+        "DESCRITIVO": 126,
+        "NARRATIVO": 89,
+        "ACADEMICO": 146
+      },
+      "by_language": {
+        "en": {
+          "DESCRITIVO": 45,
+          "NARRATIVO": 42,
+          "ACADEMICO": 43
+        },
+        "pt": {
+          "DESCRITIVO": 81,
+          "NARRATIVO": 47,
+          "ACADEMICO": 103
+        }
+      }
+    },
+    "test": {
+      "total": 300,
+      "labels": {
+        "ACADEMICO": 139,
+        "NARRATIVO": 61,
+        "DESCRITIVO": 100
+      },
+      "by_language": {
+        "en": {
+          "ACADEMICO": 43,
+          "DESCRITIVO": 39,
+          "NARRATIVO": 43
+        },
+        "pt": {
+          "ACADEMICO": 96,
+          "NARRATIVO": 18,
+          "DESCRITIVO": 61
+        }
+      }
+    }
+  }
+}
